@@ -1,0 +1,293 @@
+{
+    "nav": {
+        "home": "Home",
+        "jewelry": "Jewelry",
+        "beads": "Prayer Beads",
+        "meditation": "Meditation",
+        "clothing": "Clothing",
+        "about": "About",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+    "home": {
+        "hero": {
+            "subtitle": "Exploring Eastern Wisdom & Daoist Metaphysics",
+            "title": "Finding the Flow in the",
+            "title_suffix": "Chaos of the Concrete Jungle",
+            "desc": "Ancient Daoist Wisdom for the Modern Soul. We bridge 5,000 years of Eastern metaphysics with your 21st-century lifestyle.",
+            "cta": "Begin Your Journey"
+        },
+        "mission": {
+            "subtitle": "Our Mission",
+            "title": "The Modern Paradox",
+            "quote": "We have more technology but less time; more connections but more loneliness. We live in the 'Urban,' but we've lost our 'Tao.'",
+            "desc": "The Urban Taoist is not about escaping to a mountain; it's about bringing the mountain to the city. Whether it's understanding the energy (Qi) of your home, navigating career changes through the I Ching, or finding stillness in a 9-to-5 grind, we provide the tools to help you live in harmony with the universe.",
+            "cta": "Read Our Story"
+        },
+        "inn": {
+            "subtitle": "Xiaoyao Inn",
+            "title": "Welcome to Xiaoyao Inn",
+            "desc": "In ancient Chinese lore, a \"Xiaoyao\" lifestyle is one of effortless wandering and spiritual freedom.",
+            "cards": {
+                "traveler": {
+                    "title": "The Traveler",
+                    "desc": "You are not just a visitor; you are a fellow traveler on the Path. Each journey begins with a single step inward."
+                },
+                "sanctuary": {
+                    "title": "The Sanctuary",
+                    "desc": "An Inn is a sanctuary for travelers to rest, exchange stories, and find guidance before heading back onto the road."
+                },
+                "path": {
+                    "title": "The Path",
+                    "desc": "Consider this site your digital Xiaoyao Inn. A place to pause, unburden your mind, and learn the art of \"Wu Wei\"."
+                }
+            },
+            "cta": "Enter the Inn"
+        },
+        "articles": {
+            "subtitle": "Wisdom for the Modern Soul",
+            "title": "Latest Articles",
+            "cta": "View All Articles",
+            "items": {
+                "qi": {
+                    "title": "Understanding Qi in the Workplace",
+                    "excerpt": "Learn how to harness the flow of energy in your professional environment for greater harmony and success.",
+                    "category": "Qi Energy"
+                },
+                "wuwei": {
+                    "title": "The Art of Wu Wei",
+                    "excerpt": "Discover the power of non-striving and how effortless action can transform your daily life.",
+                    "category": "Philosophy"
+                },
+                "iching": {
+                    "title": "I Ching for Decision Making",
+                    "excerpt": "Ancient wisdom for modern choices. Use the Book of Changes to navigate lifes crossroads.",
+                    "category": "Divination"
+                }
+            }
+        },
+        "video": {
+            "subtitle": "Visual Teachings",
+            "title": "Watch & Learn",
+            "desc": "Explore our YouTube channel for in-depth discussions on Daoist philosophy, metaphysics, and practical wisdom for the modern world.",
+            "items": {
+                "1": "Daoism for Beginners Series",
+                "2": "I Ching Reading Tutorials",
+                "3": "Meditation Guidance",
+                "4": "Urban Feng Shui Tips"
+            },
+            "cta": "Explore Videos"
+        }
+    },
+    "cart": {
+        "title": "Shopping Cart",
+        "empty": "Your cart is empty",
+        "empty_cta": "Explore our collection and pick your favorite jewelry",
+        "subtotal": "Subtotal",
+        "checkout": "Checkout",
+        "shipping": "Shipping will be calculated at checkout"
+    },
+    "hero": {
+        "slide1": {
+            "title": "Year of the Horse",
+            "subtitle": "Fortune and Prosperity",
+            "description": "New Year limited edition series, bringing you good luck and blessings",
+            "cta": "Explore Collection"
+        },
+        "slide2": {
+            "title": "In the Name of Red String",
+            "subtitle": "Guarding Your Peace",
+            "description": "Inheriting thousands of years of red string culture, each one carries beautiful blessings and protection",
+            "cta": "Explore Red String"
+        },
+        "slide3": {
+            "title": "More Than Just Jewelry",
+            "subtitle": "A Way of Life",
+            "description": "Find tranquility in the hustle and bustle, let jewelry light up your inner glow",
+            "cta": "About Us"
+        }
+    },
+    "about": {
+        "founder": "Lotus",
+        "role": "Founder",
+        "more": "Learn More"
+    },
+    "announcements": [
+        "Free shipping on orders over ¥299",
+        "Buy 2 Get 1 Free (Code: B3)",
+        "30-Day Hassle-Free Returns"
+    ],
+    "products": {
+        "title": "Featured Collection",
+        "subtitle": "Each piece carries unique energy and blessings",
+        "view_all": "View All",
+        "add_to_cart": "Add to Cart",
+        "save": "Save",
+        "reviews": "Reviews",
+        "items": {
+            "1": "Amethyst Serenity Bracelet",
+            "2": "Rose Quartz Heart Necklace",
+            "3": "Obsidian Dragon Guardian Bracelet",
+            "4": "Moonstone Vintage Ring",
+            "5": "Turquoise Peace Bracelet",
+            "6": "Citrine Wealth Bracelet"
+        }
+    },
+    "categories": {
+        "title": "Explore Categories",
+        "subtitle": "From prayer beads to exquisite jewelry, find your unique piece",
+        "explore": "Explore",
+        "items": {
+            "beads": "Prayer Beads",
+            "necklaces": "Necklaces",
+            "bracelets": "Bracelets",
+            "rings": "Rings",
+            "earrings": "Earrings",
+            "anklets": "Anklets"
+        }
+    },
+    "blog": {
+        "title": "Blog Posts",
+        "subtitle": "Explore spiritual knowledge and discover life wisdom",
+        "view_all": "View All",
+        "read_more": "Read More",
+        "posts": {
+            "1": {
+                "title": "Angel Number 666: A Guide to Balance and Awareness",
+                "excerpt": "Explore the deep meaning behind angel number 666 and how it leads us to inner balance.",
+                "date": "January 26, 2026"
+            },
+            "2": {
+                "title": "Symbolism of the Goat: Secrets and Spiritual Power",
+                "excerpt": "The symbolic meaning of the goat in different cultures and its spiritual power.",
+                "date": "January 23, 2026"
+            },
+            "3": {
+                "title": "Angel Number 888: Prosperity, Success and Harmony",
+                "excerpt": "What is 888 telling you when it appears frequently? Learn about its powerful blessings.",
+                "date": "January 19, 2026"
+            }
+        }
+    },
+    "newsletter": {
+        "title": "Awaken Your Inner Healing Power",
+        "subtitle": "Subscribe to get <0>15%</0> off your first order",
+        "placeholder": "Enter your email",
+        "submit": "Subscribe",
+        "success": "Thanks for subscribing!",
+        "privacy": "By subscribing, you agree to receive marketing emails. You can unsubscribe at any time."
+    },
+    "footer": {
+        "description": "More than just jewelry, it's a way of life. We are dedicated to bringing you exquisite jewelry full of spiritual power.",
+        "address": "Ningbo City, Zhejiang Province",
+        "sections": {
+            "explore": "Explore",
+            "support": "Support",
+            "popular": "Popular Searches",
+            "follow": "Follow Us"
+        },
+        "links": {
+            "about": "About Us",
+            "blog": "Blog",
+            "gemstone": "Gemstone Knowledge",
+            "symbolism": "Symbolism",
+            "size_guide": "Size Guide",
+            "contact": "Contact Us",
+            "tracking": "Order Tracking",
+            "refund": "Refund Policy",
+            "shipping": "Shipping Info",
+            "faq": "FAQs"
+        },
+        "popular_terms": [
+            "Red String Bracelet",
+            "Jade Bangle",
+            "Moonstone",
+            "Protection Jewelry"
+        ],
+        "copyright": "© 2025 ZhiAmulet. All rights reserved.",
+        "privacy_policy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "cookie_settings": "Cookie Settings"
+    },
+    "禅意饰界": "ZhiAmulet",
+    "common": {
+        "lang": "en"
+    },
+    "meditation": {
+        "badge": "Mind, Body & Spirit",
+        "title": "Meditation Supplies",
+        "subtitle": "Carefully curated tools and accessories for your meditation journey, helping you find inner peace and balance",
+        "shop_title": "Featured Meditation Supplies",
+        "shop_subtitle": "Each item is carefully selected to enhance your spiritual practice",
+        "quick_view": "Quick View",
+        "guide_title": "Begin Your Meditation Journey",
+        "guide_desc": "Meditation is more than sitting still — it's a way of connecting with your inner self. Let our meditation guide lead you to the tranquil garden within.",
+        "guide_cta": "Read Meditation Guide",
+        "features": {
+            "1": {
+                "title": "Deep Meditation",
+                "desc": "Premium cushions and tools to help you maintain proper posture and enter deep relaxation"
+            },
+            "2": {
+                "title": "Aromatherapy Healing",
+                "desc": "Natural incense and aromatherapy to create a serene atmosphere and awaken inner peace"
+            },
+            "3": {
+                "title": "Mala Practice",
+                "desc": "Handcrafted mala beads, each carrying the power of focus and awareness"
+            }
+        },
+        "categories": {
+            "all": "All",
+            "cushion": "Cushions",
+            "incense": "Incense",
+            "mala": "Mala Beads",
+            "bowl": "Singing Bowls",
+            "candle": "Candles",
+            "set": "Starter Sets"
+        },
+        "products": {
+            "1": {
+                "name": "Natural Linen Meditation Cushion",
+                "desc": "Made with organic linen fabric and buckwheat hull filling for a comfortable, stable practice"
+            },
+            "2": {
+                "name": "Sandalwood Calming Incense",
+                "desc": "Handcrafted using traditional methods with natural sandalwood powder, burns for ~45 minutes"
+            },
+            "3": {
+                "name": "Red Sandalwood 108-Bead Mala",
+                "desc": "Selected Indian red sandalwood, hand-polished, perfect for daily chanting and wearing"
+            },
+            "4": {
+                "name": "Handmade Nepalese Singing Bowl",
+                "desc": "Seven-metal alloy, hand-forged with pure, resonant tones for sound healing and meditation"
+            },
+            "5": {
+                "name": "Natural Soy Meditation Candle",
+                "desc": "100% natural soy wax with lavender essential oil, creating a serene meditation atmosphere"
+            },
+            "6": {
+                "name": "Deluxe Meditation Starter Set",
+                "desc": "Includes cushion, incense, candle, and mala beads — everything you need to begin your practice"
+            }
+        }
+    },
+    "contact": {
+        "title": "Contact Us",
+        "subtitle": "Have any questions or suggestions? We're here to help",
+        "message_title": "Leave Us a Message",
+        "address_label": "Store Address",
+        "phone_label": "Phone",
+        "email_label": "Email",
+        "hours_label": "Business Hours",
+        "hours_value": "Monday – Sunday: 10:00 AM – 10:00 PM",
+        "form": {
+            "name": "Name",
+            "email": "Email",
+            "subject": "Subject",
+            "message": "Your Message",
+            "submit": "Send Message"
+        }
+    }
+}
